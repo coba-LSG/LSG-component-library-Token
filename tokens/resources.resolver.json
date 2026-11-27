@@ -1,0 +1,407 @@
+{
+    "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+    "name": "LSG design tokens",
+    "version": "2025.10",
+    "sets": {
+        "base": {
+            "sources": [
+                {
+                    "$ref": "primitive/color.tokens.json"
+                },
+                {
+                    "$ref": "component/accordion.tokens.json"
+                },
+                {
+                    "$ref": "component/actionButton.tokens.json"
+                },
+                {
+                    "$ref": "component/alert.tokens.json"
+                },
+                {
+                    "$ref": "component/badge.tokens.json"
+                },
+                {
+                    "$ref": "component/bannerMessage.tokens.json"
+                },
+                {
+                    "$ref": "component/barChart.tokens.json"
+                },
+                {
+                    "$ref": "component/barDiagram.tokens.json"
+                },
+                {
+                    "$ref": "component/brandbar.tokens.json"
+                },
+                {
+                    "$ref": "component/breadCrumbs.tokens.json"
+                },
+                {
+                    "$ref": "component/breadCrumbsItem.tokens.json"
+                },
+                {
+                    "$ref": "component/button.tokens.json"
+                },
+                {
+                    "$ref": "component/calendar.tokens.json"
+                },
+                {
+                    "$ref": "component/card.tokens.json"
+                },
+                {
+                    "$ref": "component/cardContainer.tokens.json"
+                },
+                {
+                    "$ref": "component/cardsCustomItem.tokens.json"
+                },
+                {
+                    "$ref": "component/chartInfos.tokens.json"
+                },
+                {
+                    "$ref": "component/chip.tokens.json"
+                },
+                {
+                    "$ref": "component/chips.tokens.json"
+                },
+                {
+                    "$ref": "component/chipsItem.tokens.json"
+                },
+                {
+                    "$ref": "component/chipsItemContainer.tokens.json"
+                },
+                {
+                    "$ref": "component/circleDiagram.tokens.json"
+                },
+                {
+                    "$ref": "component/circleIconLink.tokens.json"
+                },
+                {
+                    "$ref": "component/clickList.tokens.json"
+                },
+                {
+                    "$ref": "component/clickListItem.tokens.json"
+                },
+                {
+                    "$ref": "component/complexTable.tokens.json"
+                },
+                {
+                    "$ref": "component/contactModule.tokens.json"
+                },
+                {
+                    "$ref": "component/dataTable.tokens.json"
+                },
+                {
+                    "$ref": "component/descriptionListItem.tokens.json"
+                },
+                {
+                    "$ref": "component/drawer.tokens.json"
+                },
+                {
+                    "$ref": "component/dwindle.tokens.json"
+                },
+                {
+                    "$ref": "component/eyeCatcher.tokens.json"
+                },
+                {
+                    "$ref": "component/feedback.tokens.json"
+                },
+                {
+                    "$ref": "component/flyout.tokens.json"
+                },
+                {
+                    "$ref": "component/footer.tokens.json"
+                },
+                {
+                    "$ref": "component/footerMetabar.tokens.json"
+                },
+                {
+                    "$ref": "component/footerNavigation.tokens.json"
+                },
+                {
+                    "$ref": "component/footnoteItem.tokens.json"
+                },
+                {
+                    "$ref": "component/formLink.tokens.json"
+                },
+                {
+                    "$ref": "component/headerContainer.tokens.json"
+                },
+                {
+                    "$ref": "component/headline.tokens.json"
+                },
+                {
+                    "$ref": "component/icon.tokens.json"
+                },
+                {
+                    "$ref": "component/iconLink.tokens.json"
+                },
+                {
+                    "$ref": "component/indicator.tokens.json"
+                },
+                {
+                    "$ref": "component/infoAreaItem.tokens.json"
+                },
+                {
+                    "$ref": "component/jumpLinks.tokens.json"
+                },
+                {
+                    "$ref": "component/lineChart.tokens.json"
+                },
+                {
+                    "$ref": "component/listItem.tokens.json"
+                },
+                {
+                    "$ref": "component/menulikeItem.tokens.json"
+                },
+                {
+                    "$ref": "component/navigationItem.tokens.json"
+                },
+                {
+                    "$ref": "component/navigationLink.tokens.json"
+                },
+                {
+                    "$ref": "component/navigationSeparator.tokens.json"
+                },
+                {
+                    "$ref": "component/onPageNavigation.tokens.json"
+                },
+                {
+                    "$ref": "component/optionsTextField.tokens.json"
+                },
+                {
+                    "$ref": "component/pagination.tokens.json"
+                },
+                {
+                    "$ref": "component/paragraph.tokens.json"
+                },
+                {
+                    "$ref": "component/picture.tokens.json"
+                },
+                {
+                    "$ref": "component/pieChart.tokens.json"
+                },
+                {
+                    "$ref": "component/processNavigation.tokens.json"
+                },
+                {
+                    "$ref": "component/processPage.tokens.json"
+                },
+                {
+                    "$ref": "component/profileWidget.tokens.json"
+                },
+                {
+                    "$ref": "component/search.tokens.json"
+                },
+                {
+                    "$ref": "component/section.tokens.json"
+                },
+                {
+                    "$ref": "component/selectionGroup.tokens.json"
+                },
+                {
+                    "$ref": "component/separatorLine.tokens.json"
+                },
+                {
+                    "$ref": "component/sideNavigationContainer.tokens.json"
+                },
+                {
+                    "$ref": "component/simpleFooter.tokens.json"
+                },
+                {
+                    "$ref": "component/simpleTable.tokens.json"
+                },
+                {
+                    "$ref": "component/slider.tokens.json"
+                },
+                {
+                    "$ref": "component/sliderPagination.tokens.json"
+                },
+                {
+                    "$ref": "component/spinner.tokens.json"
+                },
+                {
+                    "$ref": "component/stage.tokens.json"
+                },
+                {
+                    "$ref": "component/statusIndicator.tokens.json"
+                },
+                {
+                    "$ref": "component/subsection.tokens.json"
+                },
+                {
+                    "$ref": "component/switch.tokens.json"
+                },
+                {
+                    "$ref": "component/tabBar.tokens.json"
+                },
+                {
+                    "$ref": "component/textField.tokens.json"
+                },
+                {
+                    "$ref": "component/textHighlight.tokens.json"
+                },
+                {
+                    "$ref": "component/textSlider.tokens.json"
+                },
+                {
+                    "$ref": "component/thumbnailLink.tokens.json"
+                },
+                {
+                    "$ref": "component/timeline.tokens.json"
+                },
+                {
+                    "$ref": "component/tooltip.tokens.json"
+                },
+                {
+                    "$ref": "component/twoLineItem.tokens.json"
+                },
+                {
+                    "$ref": "component/upload.tokens.json"
+                },
+                {
+                    "$ref": "primitive/animation.tokens.json"
+                },
+                {
+                    "$ref": "semantic/size.tokes.json"
+                }
+            ]
+        }
+    },
+    "modifiers": {
+        "theme": {
+            "contexts": {
+                "brand": [
+                    {
+                        "$ref": "semantic/color.brand.tokens.json"
+                    }
+                ],
+                "contrastDark": [
+                    {
+                        "$ref": "semantic/color.contrastDark.tokens.json"
+                    }
+                ],
+                "contrastLight": [
+                    {
+                        "$ref": "semantic/color.contrastLight.tokens.json"
+                    }
+                ],
+                "dark": [
+                    {
+                        "$ref": "semantic/color.dark.tokens.json"
+                    }
+                ],
+                "elevatedDark": [
+                    {
+                        "$ref": "semantic/color.elevatedDark.tokens.json"
+                    }
+                ],
+                "hover": [
+                    {
+                        "$ref": "semantic/color.elevatedLight.tokens.json"
+                    }
+                ],
+                "light": [
+                    {
+                        "$ref": "semantic/color.light.tokens.json"
+                    }
+                ],
+                "medium": [
+                    {
+                        "$ref": "semantic/color.medium.tokens.json"
+                    }
+                ]
+            },
+            "default": "light"
+        },
+        "viewport": {
+            "contexts": {
+                "xs": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    }
+                ],
+                "sm": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.sm.tokens.json"
+                    }
+                ],
+                "md": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.sm.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.md.tokens.json"
+                    }
+                ],
+                "lg": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.sm.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.md.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.lg.tokens.json"
+                    }
+                ],
+                "xl": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.sm.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.md.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.lg.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.xl.tokens.json"
+                    }
+                ],
+                "xxl": [
+                    {
+                        "$ref": "semantic/typography.xs.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.sm.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.md.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.lg.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.xl.tokens.json"
+                    },
+                    {
+                        "$ref": "semantic/typography.xxl.tokens.json"
+                    }
+                ]
+            },
+            "default": "xs"
+        }
+    },
+    "resolutionOrder": [
+        {
+            "$ref": "#/sets/base"
+        },
+        {
+            "$ref": "#/modifiers/theme"
+        },
+        {
+            "$ref": "#/modifiers/viewport"
+        }
+    ]
+}
