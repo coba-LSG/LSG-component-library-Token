@@ -1,0 +1,36 @@
+{
+    "color": {
+        "component": {
+            "complexTable": {
+                "colHeadline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colBorderHeadLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.separatorLine}"
+                },
+                "colBorderTableRows": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "colTableRows": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colIconSortHoverHeader": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                },
+                "colIconSortHoverElementOrActive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colHoverBgTableRows": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                }
+            }
+        }
+    }
+}

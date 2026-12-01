@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "sliderPagination": {
+                "bg": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "pointInitial": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "pointActive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "outline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.separatorLine}"
+                }
+            }
+        }
+    }
+}

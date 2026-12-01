@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "navigationSeparator": {
+                "line": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

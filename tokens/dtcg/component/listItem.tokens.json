@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "listItem": {
+                "itemText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

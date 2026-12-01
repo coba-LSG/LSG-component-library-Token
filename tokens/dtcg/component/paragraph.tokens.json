@@ -1,0 +1,52 @@
+{
+    "color": {
+        "component": {
+            "paragraph": {
+                "copyText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "copyTextHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "helperText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "helperTextHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "errorText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "errorTextHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "borderLink": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "borderLinkHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "linkDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "fineLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "bannerMessage": {
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                }
+            }
+        }
+    }
+}

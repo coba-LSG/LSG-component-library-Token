@@ -1,0 +1,28 @@
+{
+    "color": {
+        "component": {
+            "circleIconLink": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "textHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondaryHover}"
+                },
+                "textHelper": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "textHelperHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiaryHover}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                }
+            }
+        }
+    }
+}

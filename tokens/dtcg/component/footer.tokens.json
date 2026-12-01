@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "footer": {
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

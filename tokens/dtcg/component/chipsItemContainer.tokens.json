@@ -1,0 +1,44 @@
+{
+    "color": {
+        "component": {
+            "chipItemContainer": {
+                "label": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "labelHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral6}"
+                },
+                "border": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "borderHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "selectedBorder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "selectedLabel": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "selectedBorderHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral8}"
+                },
+                "selectedLabelHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral8}"
+                },
+                "selectedBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                }
+            }
+        }
+    }
+}

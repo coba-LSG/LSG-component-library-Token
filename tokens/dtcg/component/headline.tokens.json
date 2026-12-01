@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "headline": {
+                "headline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "overline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "subline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

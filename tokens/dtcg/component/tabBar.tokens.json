@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "tabBar": {
+                "arrowFallbackBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "arrowGradient": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "bottomLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

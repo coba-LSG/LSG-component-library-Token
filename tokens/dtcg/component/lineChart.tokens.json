@@ -1,0 +1,134 @@
+{
+    "color": {
+        "component": {
+            "lineChart": {
+                "chartColors": {
+                    "border": {
+                        "$type": "color",
+                        "$value": "{color.semantic.fineLine}"
+                    },
+                    "text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral5}"
+                    },
+                    "baseline": {
+                        "$type": "color",
+                        "$value": "{color.semantic.contentPrimary}"
+                    },
+                    "line_1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "line_2": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral7}"
+                    },
+                    "line_3": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral3}"
+                    },
+                    "line_4": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral5}"
+                    },
+                    "line_5": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral6}"
+                    }
+                },
+                "ChartInfoColors": {
+                    "brand_Primary_1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "brand_Primary_2": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral7}"
+                    },
+                    "neutral_3": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral3}"
+                    },
+                    "neutral_5": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral5}"
+                    },
+                    "neutral_6": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral6}"
+                    },
+                    "label_text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "value_text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "value_text_red": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent1}"
+                    },
+                    "value_text_green": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent2}"
+                    }
+                },
+                "tooltipColors": {
+                    "title": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral7}"
+                    },
+                    "background": {
+                        "$type": "color",
+                        "$value": "{color.semantic.background}"
+                    }
+                },
+                "lineAccent_1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "lineAccent_2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "lineAccent_3": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "lineAccent_4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "lineAccent_5": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "indicatorLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "gridLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "zeroLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.separatorLine}"
+                },
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "border": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

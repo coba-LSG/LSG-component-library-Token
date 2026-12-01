@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "spinner": {
+                "colActionPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

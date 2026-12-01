@@ -1,0 +1,36 @@
+{
+    "color": {
+        "component": {
+            "alert": {
+                "primary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "primary_2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "success": {
+                    "$type": "color",
+                    "$value": "{color.semantic.success}"
+                },
+                "error": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "warning": {
+                    "$type": "color",
+                    "$value": "{color.semantic.warning}"
+                },
+                "copyText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "backgroundDefault": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "color": {
+        "component": {
+            "textField": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "textFocus": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "error": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "textInitial": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "placeholder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "lineInitial": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "lineHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "lineFocus": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

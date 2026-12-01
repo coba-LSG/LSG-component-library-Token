@@ -1,0 +1,1264 @@
+{
+    "typography": {
+        "semantic": {
+            "1": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 2.75,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 3.25,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": -0.4,
+                        "unit": "px"
+                    }
+                }
+            },
+            "2": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 2,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 2.5,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": -0.2,
+                        "unit": "px"
+                    }
+                }
+            },
+            "3": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.6875,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 2.25,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": -0.2,
+                        "unit": "px"
+                    }
+                }
+            },
+            "4": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.375,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.75,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": -0.1,
+                        "unit": "px"
+                    }
+                }
+            },
+            "5": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.0625,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.75,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 0,
+                        "unit": "px"
+                    }
+                }
+            },
+            "6": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 0.9375,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.5,
+                        "unit": "rem"
+                    }
+                },
+                "letterSpacing": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 0.1,
+                        "unit": "px"
+                    }
+                }
+            },
+            "7": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 0.8125,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1.25,
+                        "unit": "rem"
+                    }
+                }
+            },
+            "8": {
+                "fontSize": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 0.6875,
+                        "unit": "rem"
+                    }
+                },
+                "lineHeight": {
+                    "$type": "dimension",
+                    "$value": {
+                        "value": 1,
+                        "unit": "rem"
+                    }
+                }
+            },
+            "-1": {
+                "fontFamily": {
+                    "$type": "fontFamily",
+                    "$value": [
+                        "Gotham",
+                        "sans-serif"
+                    ]
+                },
+                "fontWeight": {
+                    "$type": "fontWeight",
+                    "$value": 700
+                }
+            },
+            "-2": {
+                "fontFamily": {
+                    "$type": "fontFamily",
+                    "$value": [
+                        "Gotham",
+                        "sans-serif"
+                    ]
+                },
+                "fontWeight": {
+                    "$type": "fontWeight",
+                    "$value": 500
+                }
+            },
+            "-3": {
+                "fontFamily": {
+                    "$type": "fontFamily",
+                    "$value": [
+                        "Gotham",
+                        "sans-serif"
+                    ]
+                },
+                "fontWeight": {
+                    "$type": "fontWeight",
+                    "$value": 400
+                }
+            },
+            "1-1": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-1.fontFamily}",
+                    "fontSize": "{typography.semantic.1.fontSize}",
+                    "fontWeight": "{typography.semantic.-1.fontWeight}",
+                    "letterSpacing": "{typography.semantic.1.letterSpacing}",
+                    "lineHeight": 1.1818181818181819
+                }
+            },
+            "1-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.1.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": "{typography.semantic.1.letterSpacing}",
+                    "lineHeight": 1.1818181818181819
+                }
+            },
+            "2-1": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-1.fontFamily}",
+                    "fontSize": "{typography.semantic.2.fontSize}",
+                    "fontWeight": "{typography.semantic.-1.fontWeight}",
+                    "letterSpacing": "{typography.semantic.2.letterSpacing}",
+                    "lineHeight": 1.25
+                }
+            },
+            "2-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.2.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": "{typography.semantic.2.letterSpacing}",
+                    "lineHeight": 1.25
+                }
+            },
+            "3-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.3.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": "{typography.semantic.3.letterSpacing}",
+                    "lineHeight": 1.3333333333333333
+                }
+            },
+            "3-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.3.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": "{typography.semantic.3.letterSpacing}",
+                    "lineHeight": 1.3333333333333333
+                }
+            },
+            "4-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.4.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": "{typography.semantic.4.letterSpacing}",
+                    "lineHeight": 1.2727272727272727
+                }
+            },
+            "4-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.4.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": "{typography.semantic.4.letterSpacing}",
+                    "lineHeight": 1.2727272727272727
+                }
+            },
+            "5-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.5.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": "{typography.semantic.5.letterSpacing}",
+                    "lineHeight": 1.6470588235294117
+                }
+            },
+            "5-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.5.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": "{typography.semantic.5.letterSpacing}",
+                    "lineHeight": 1.6470588235294117
+                }
+            },
+            "6-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.6.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": "{typography.semantic.6.letterSpacing}",
+                    "lineHeight": 1.6
+                }
+            },
+            "6-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.6.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": "{typography.semantic.6.letterSpacing}",
+                    "lineHeight": 1.6
+                }
+            },
+            "7-1": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-1.fontFamily}",
+                    "fontSize": "{typography.semantic.7.fontSize}",
+                    "fontWeight": "{typography.semantic.-1.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.3,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.5384615384615385
+                }
+            },
+            "7-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.7.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.2,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.5384615384615385
+                }
+            },
+            "7-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.7.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.2,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.5384615384615385
+                }
+            },
+            "8-1": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-1.fontFamily}",
+                    "fontSize": "{typography.semantic.8.fontSize}",
+                    "fontWeight": "{typography.semantic.-1.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.4,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.4545454545454546
+                }
+            },
+            "8-2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-2.fontFamily}",
+                    "fontSize": "{typography.semantic.8.fontSize}",
+                    "fontWeight": "{typography.semantic.-2.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.3,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.4545454545454546
+                }
+            },
+            "8-3": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.8.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.2,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.4545454545454546
+                }
+            },
+            "overlineH1": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-3}"
+            },
+            "overlineH2": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-3.fontFamily}",
+                    "fontSize": "{typography.semantic.5.fontSize}",
+                    "fontWeight": "{typography.semantic.-3.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0,
+                        "unit": "px"
+                    },
+                    "lineHeight": 1.6470588235294117
+                }
+            },
+            "overlineH3": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-3}"
+            },
+            "overlineH4": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "overlineSmall": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "h4overlineWide": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "overlineSmallWide": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "lineLengthWideParagraph": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-3}"
+            },
+            "lineLengthWideLeadText": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-3}"
+            },
+            "lineLengthWideCopyText": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-3}"
+            },
+            "lineLengthWideHelperText": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "lineLengthWideInfoText": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-3}"
+            },
+            "lineLengthWideH4": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-2}"
+            },
+            "lineLengthWideH5": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-2}"
+            },
+            "lineLengthWideH6": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-2}"
+            },
+            "textAiMarker": {
+                "$type": "typography",
+                "$value": {
+                    "fontFamily": "{typography.semantic.-1.fontFamily}",
+                    "fontSize": {
+                        "value": 0.625,
+                        "unit": "rem"
+                    },
+                    "fontWeight": "{typography.semantic.-1.fontWeight}",
+                    "letterSpacing": {
+                        "value": 0.2,
+                        "unit": "px"
+                    },
+                    "lineHeight": 2
+                }
+            },
+            "h1": {
+                "$type": "typography",
+                "$value": "{typography.semantic.1-1}"
+            },
+            "h2": {
+                "$type": "typography",
+                "$value": "{typography.semantic.2-1}"
+            },
+            "h3": {
+                "$type": "typography",
+                "$value": "{typography.semantic.3-2}"
+            },
+            "h4": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-2}"
+            },
+            "h5": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-2}"
+            },
+            "h6": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-2}"
+            },
+            "h1Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.1-3}"
+            },
+            "h2Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.2-3}"
+            },
+            "h3Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.3-3}"
+            },
+            "h4Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-3}"
+            },
+            "h5Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-3}"
+            },
+            "h6Thin": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-3}"
+            },
+            "textLead": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-3}"
+            },
+            "textSignal": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-2}"
+            },
+            "textOverline": {
+                "$type": "typography",
+                "$value": "{typography.semantic.4-3}"
+            },
+            "textCopy": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-3}"
+            },
+            "textCopyStrong": {
+                "$type": "typography",
+                "$value": "{typography.semantic.5-2}"
+            },
+            "textLabelInteractive": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-2}"
+            },
+            "textInfo": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-3}"
+            },
+            "textInfoStrong": {
+                "$type": "typography",
+                "$value": "{typography.semantic.6-2}"
+            },
+            "textFootnote": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textDisclaimer": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textCaption": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textLabelSm": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textHelper": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textError": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-3}"
+            },
+            "textBadge": {
+                "$type": "typography",
+                "$value": "{typography.semantic.8-2}"
+            },
+            "textBadgeLarge": {
+                "$type": "typography",
+                "$value": "{typography.semantic.7-2}"
+            }
+        }
+    },
+    "size": {
+        "semantic": {
+            "textWidth": {
+                "wide": {
+                    "1": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 61.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "2": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 55,
+                            "unit": "rem"
+                        }
+                    },
+                    "3": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48.75,
+                            "unit": "rem"
+                        }
+                    },
+                    "4": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "5": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "6": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "7": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 55,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH1-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 56.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH2-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 51.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH3-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48.75,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH4-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmall-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmallWide-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideParagraph-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideLeadText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideCopyText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideHelperText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideInfoText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH4-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH5-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH6-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH1": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineH1-base}"
+                    },
+                    "overlineH2": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineH2-base}"
+                    },
+                    "overlineH3": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineH3-base}"
+                    },
+                    "overlineH4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineH4-base}"
+                    },
+                    "overlineSmall": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineSmall-base}"
+                    },
+                    "h4overlineWide": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmallWide": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.overlineSmallWide-base}"
+                    },
+                    "lineLengthWideParagraph": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideParagraph-base}"
+                    },
+                    "lineLengthWideLeadText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideLeadText-base}"
+                    },
+                    "lineLengthWideCopyText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideCopyText-base}"
+                    },
+                    "lineLengthWideHelperText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideHelperText-base}"
+                    },
+                    "lineLengthWideInfoText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideInfoText-base}"
+                    },
+                    "lineLengthWideH4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideH4-base}"
+                    },
+                    "lineLengthWideH5": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideH5-base}"
+                    },
+                    "lineLengthWideH6": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.lineLengthWideH6-base}"
+                    },
+                    "h1": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.1}"
+                    },
+                    "h2": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.2}"
+                    },
+                    "h3": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.3}"
+                    },
+                    "h4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.4}"
+                    },
+                    "h5": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.5}"
+                    },
+                    "h6": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.6}"
+                    },
+                    "h1Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.1}"
+                    },
+                    "h2Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.2}"
+                    },
+                    "h3Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.3}"
+                    },
+                    "h4Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.4}"
+                    },
+                    "h5Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.5}"
+                    },
+                    "h6Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.6}"
+                    },
+                    "textLead": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.4}"
+                    },
+                    "textSignal": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.4}"
+                    },
+                    "textOverline": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.4}"
+                    },
+                    "textCopy": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.5}"
+                    },
+                    "textCopyStrong": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.5}"
+                    },
+                    "textLabelInteractive": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.6}"
+                    },
+                    "textInfo": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.6}"
+                    },
+                    "textInfoStrong": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.6}"
+                    },
+                    "textFootnote": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textDisclaimer": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textCaption": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textLabelSm": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textHelper": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textError": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "textBadgeLarge": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.7}"
+                    },
+                    "overlineH4Wide": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.wide.h4overlineWide}"
+                    }
+                },
+                "narrow": {
+                    "1": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 56.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "2": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 51.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "3": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48.75,
+                            "unit": "rem"
+                        }
+                    },
+                    "4": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "5": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "6": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "7": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 55,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH1-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 56.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH2-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 51.25,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH3-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48.75,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH4-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmall-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 48,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmallWide-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideParagraph-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideLeadText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideCopyText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideHelperText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideInfoText-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH4-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH5-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "lineLengthWideH6-base": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineH1": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineH1-base}"
+                    },
+                    "overlineH2": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineH2-base}"
+                    },
+                    "overlineH3": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineH3-base}"
+                    },
+                    "overlineH4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineH4-base}"
+                    },
+                    "overlineSmall": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineSmall-base}"
+                    },
+                    "h4overlineWide": {
+                        "$type": "dimension",
+                        "$value": {
+                            "value": 60,
+                            "unit": "rem"
+                        }
+                    },
+                    "overlineSmallWide": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.overlineSmallWide-base}"
+                    },
+                    "lineLengthWideParagraph": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideParagraph-base}"
+                    },
+                    "lineLengthWideLeadText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideLeadText-base}"
+                    },
+                    "lineLengthWideCopyText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideCopyText-base}"
+                    },
+                    "lineLengthWideHelperText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideHelperText-base}"
+                    },
+                    "lineLengthWideInfoText": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideInfoText-base}"
+                    },
+                    "lineLengthWideH4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideH4-base}"
+                    },
+                    "lineLengthWideH5": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideH5-base}"
+                    },
+                    "lineLengthWideH6": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.lineLengthWideH6-base}"
+                    },
+                    "h1": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.1}"
+                    },
+                    "h2": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.2}"
+                    },
+                    "h3": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.3}"
+                    },
+                    "h4": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.4}"
+                    },
+                    "h5": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.5}"
+                    },
+                    "h6": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.6}"
+                    },
+                    "h1Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.1}"
+                    },
+                    "h2Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.2}"
+                    },
+                    "h3Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.3}"
+                    },
+                    "h4Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.4}"
+                    },
+                    "h5Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.5}"
+                    },
+                    "h6Thin": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.6}"
+                    },
+                    "textLead": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.4}"
+                    },
+                    "textSignal": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.4}"
+                    },
+                    "textOverline": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.4}"
+                    },
+                    "textCopy": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.5}"
+                    },
+                    "textCopyStrong": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.5}"
+                    },
+                    "textLabelInteractive": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.6}"
+                    },
+                    "textInfo": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.6}"
+                    },
+                    "textInfoStrong": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.6}"
+                    },
+                    "textFootnote": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textDisclaimer": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textCaption": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textLabelSm": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textHelper": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textError": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "textBadgeLarge": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.7}"
+                    },
+                    "overlineH4Wide": {
+                        "$type": "dimension",
+                        "$value": "{size.semantic.textWidth.narrow.h4overlineWide}"
+                    }
+                }
+            }
+        }
+    }
+}

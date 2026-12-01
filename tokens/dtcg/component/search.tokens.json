@@ -1,0 +1,32 @@
+{
+    "color": {
+        "component": {
+            "search": {
+                "groupLabel": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "outlineInitial": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "outlineHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondaryHover}"
+                },
+                "outlineFocus": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "scrollerThumb": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "scrollerThumbBorder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

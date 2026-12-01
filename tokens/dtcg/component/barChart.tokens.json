@@ -1,0 +1,104 @@
+{
+    "color": {
+        "component": {
+            "barChart": {
+                "axisText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "gridLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                },
+                "limitLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "highlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "variant_1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent1}"
+                },
+                "variant_2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent2}"
+                },
+                "variant_3": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent3}"
+                },
+                "variant_4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent4}"
+                },
+                "variant_5": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent5}"
+                },
+                "variant_6": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent6}"
+                },
+                "variant_7": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                },
+                "variant_8": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                },
+                "variant_9": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral3}"
+                },
+                "variant_10": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "variant_11": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "variant_12": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral6}"
+                },
+                "variant_13": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "variant_14": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral8}"
+                },
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "barLabel": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "highlightPositive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.success}"
+                },
+                "highlightNegative": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                }
+            }
+        }
+    },
+    "typography": {
+        "component": {
+            "barChart": {
+                "$type": "typography",
+                "$value": "{typography.semantic.textInfoStrong}"
+            }
+        }
+    }
+}

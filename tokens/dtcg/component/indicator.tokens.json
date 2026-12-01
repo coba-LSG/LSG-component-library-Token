@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "indicator": {
+                "colActionPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                }
+            }
+        }
+    }
+}

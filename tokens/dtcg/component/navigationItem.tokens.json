@@ -1,0 +1,32 @@
+{
+    "color": {
+        "component": {
+            "navigationItem": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "textHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondaryHover}"
+                },
+                "textSecondary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "textSecondaryHighlight": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiaryHover}"
+                },
+                "disabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "outline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.separatorLine}"
+                }
+            }
+        }
+    }
+}

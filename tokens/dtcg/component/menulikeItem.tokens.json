@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "menulikeItem": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "textSelected": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "bgHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                }
+            }
+        }
+    }
+}

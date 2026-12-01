@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "optionsTextField": {
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "selectionGroup": {
+                "legend": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

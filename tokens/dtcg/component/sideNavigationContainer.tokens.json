@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "sideNavigationContainer": {
+                "colBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

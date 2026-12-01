@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "drawer": {
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

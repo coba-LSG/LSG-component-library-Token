@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "breadCrumbsItem": {
+                "colActionSecondary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "colActionSecondaryHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondaryHover}"
+                },
+                "colActionInactive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                }
+            }
+        }
+    }
+}

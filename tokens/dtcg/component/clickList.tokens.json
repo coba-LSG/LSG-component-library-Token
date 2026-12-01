@@ -1,0 +1,33 @@
+{
+    "marginBottom": {
+        "$description": "Unfinished TypeScript declaration (component/clickList.tokens.ts, default[\"marginBottom\"]): \"{size.semantic.marginBottomMedium}\". Not a DTCG token."
+    },
+    "zIndexHover": {
+        "$description": "Unfinished TypeScript declaration (component/clickList.tokens.ts, default[\"zIndexHover\"]): \"{zIndex.semantic.action}\". Not a DTCG token."
+    },
+    "typography": {
+        "$type": "typography",
+        "$value": "{typography.semantic.textInfoStrong}"
+    },
+    "columnGap": {
+        "$type": "dimension",
+        "$value": {
+            "value": 32,
+            "unit": "px"
+        }
+    },
+    "toggleHeaderGap": {
+        "$type": "dimension",
+        "$value": {
+            "value": 8,
+            "unit": "px"
+        }
+    },
+    "toggleHeaderPadding": {
+        "$type": "dimension",
+        "$value": {
+            "value": 8,
+            "unit": "px"
+        }
+    }
+}

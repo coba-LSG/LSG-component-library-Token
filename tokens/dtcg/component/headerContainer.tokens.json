@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "headerContainer": {
+                "headerContainerBorder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "bg": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "border": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "segmentLabel": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

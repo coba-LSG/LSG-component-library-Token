@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "footerMetabar": {
+                "link": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

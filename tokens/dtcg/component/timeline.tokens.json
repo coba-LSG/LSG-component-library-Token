@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "timeline": {
+                "inactiveItem": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "activeItem": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                }
+            }
+        }
+    }
+}

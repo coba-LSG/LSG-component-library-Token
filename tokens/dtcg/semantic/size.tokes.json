@@ -1,0 +1,19 @@
+{
+    "semantic": {
+        "innerPadding": {},
+        "outerPadding": {},
+        "marginBottom": {},
+        "heights": {},
+        "columnGap": {},
+        "focusRingPadding": {},
+        "form": {},
+        "radius": {},
+        "page": {},
+        "stroke": {}
+    },
+    "other": {
+        "shadow": {},
+        "breakpoints": {},
+        "zIndex": {}
+    }
+}

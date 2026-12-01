@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "stage": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

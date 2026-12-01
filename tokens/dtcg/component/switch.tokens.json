@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "switch": {
+                "colError": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "footnoteItem": {
+                "identifier": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

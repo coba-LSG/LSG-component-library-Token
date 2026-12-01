@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "processPage": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

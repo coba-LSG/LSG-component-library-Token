@@ -1,0 +1,28 @@
+{
+    "color": {
+        "component": {
+            "dataTable": {
+                "colNeutral4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "colBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colFineLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "colActionKeyboardFocus": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionKeyboardFocus}"
+                }
+            }
+        }
+    }
+}

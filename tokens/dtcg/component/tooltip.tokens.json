@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "tooltip": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                },
+                "outline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

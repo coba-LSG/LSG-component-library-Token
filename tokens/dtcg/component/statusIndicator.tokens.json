@@ -1,0 +1,36 @@
+{
+    "color": {
+        "component": {
+            "statusIndicator": {
+                "colors": {
+                    "bodyTextColor": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "inactiveColor": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionInactive}"
+                    },
+                    "success": {
+                        "$type": "color",
+                        "$value": "{color.semantic.success}"
+                    },
+                    "warning": {
+                        "$type": "color",
+                        "$value": "{color.semantic.warning}"
+                    },
+                    "error": {
+                        "$type": "color",
+                        "$value": "{color.semantic.error}"
+                    }
+                },
+                "statusIndicatorColors": {
+                    "bodyTextColor": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    }
+                }
+            }
+        }
+    }
+}

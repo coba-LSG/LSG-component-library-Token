@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "subsection": {
+                "separator": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

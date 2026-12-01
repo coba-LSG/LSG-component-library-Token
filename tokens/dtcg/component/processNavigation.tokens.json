@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "processNavigation": {
+                "line": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent1}"
+                },
+                "lineDark": {
+                    "$type": "color",
+                    "$value": "{color.semantic.contentPrimary}"
+                },
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "picture": {
+                "colors": {
+                    "background": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    }
+                },
+                "textColors": {
+                    "textSecondary": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textSupplementary}"
+                    }
+                }
+            }
+        }
+    }
+}

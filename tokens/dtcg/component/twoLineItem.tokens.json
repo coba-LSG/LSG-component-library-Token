@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "twoLineItem": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

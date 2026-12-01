@@ -1,0 +1,32 @@
+{
+    "color": {
+        "component": {
+            "cardsCustomItem": {
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "colSeparatorLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.separatorLine}"
+                },
+                "colFineLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "colActionTertiaryHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiaryHover}"
+                },
+                "colNeutral2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                }
+            }
+        }
+    }
+}

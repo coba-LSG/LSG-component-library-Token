@@ -1,0 +1,172 @@
+{
+    "all": {
+        "borderRadius": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"all\"][\"borderRadius\"]): \"{radius.semantic.bu-8}\". Not a DTCG token."
+        },
+        "overshoot": {
+            "$type": "dimension",
+            "$value": {
+                "value": 4,
+                "unit": "px"
+            }
+        },
+        "focusOutlineWidth": {
+            "$type": "dimension",
+            "$value": {
+                "value": 2,
+                "unit": "px"
+            }
+        },
+        "focusOutlineOffset": {
+            "$type": "dimension",
+            "$value": {
+                "value": 4,
+                "unit": "px"
+            }
+        }
+    },
+    "primary": {
+        "boxShadowFloating": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"primary\"][\"boxShadowFloating\"]): \"{boxShadow.semantic.floating}\". Not a DTCG token."
+        },
+        "boxShadowFloatingHover": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"primary\"][\"boxShadowFloatingHover\"]): \"{boxShadow.semantic.floating}\". Not a DTCG token."
+        },
+        "boxShadowFloatingClicked": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"primary\"][\"boxShadowFloatingClicked\"]): \"{boxShadow.semantic.floating}\". Not a DTCG token."
+        },
+        "borderWidth": {
+            "$type": "number",
+            "$value": 0
+        },
+        "animationWidth": {
+            "$type": "dimension",
+            "$value": {
+                "value": 6,
+                "unit": "px"
+            }
+        }
+    },
+    "secondary": {
+        "borderTransition": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"secondary\"][\"borderTransition\"]): \"\". Not a DTCG token."
+        },
+        "borderTransitionProperty": {
+            "$description": "Unfinished TypeScript declaration (component/dwindle.tokens.ts, default[\"secondary\"][\"borderTransitionProperty\"]): \"all {animation.semantic.duration} ease-in-out\". Not a DTCG token."
+        },
+        "borderWidth": {
+            "$type": "dimension",
+            "$value": {
+                "value": 1,
+                "unit": "px"
+            }
+        },
+        "insetHover": {
+            "$type": "dimension",
+            "$value": {
+                "value": 1,
+                "unit": "px"
+            }
+        },
+        "insetActive": {
+            "$type": "dimension",
+            "$value": {
+                "value": 3,
+                "unit": "px"
+            }
+        }
+    },
+    "color": {
+        "component": {
+            "dwindle": {
+                "primary": {
+                    "background": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "backgroundHover": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1Hover}"
+                    },
+                    "text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1Inscription}"
+                    },
+                    "textHighlight": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1HoverInscription}"
+                    },
+                    "focusOutline": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textHighlight}"
+                    }
+                },
+                "secondary": {
+                    "background": {
+                        "$type": "color",
+                        "$value": {
+                            "colorSpace": "srgb",
+                            "components": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "alpha": 0
+                        }
+                    },
+                    "border": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionSecondary}"
+                    },
+                    "borderHighlight": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionSecondaryHover}"
+                    },
+                    "text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "textHighlight": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textHighlight}"
+                    },
+                    "focusOutline": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textHighlight}"
+                    }
+                },
+                "disabled": {
+                    "border": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionOutlineInactive}"
+                    },
+                    "background": {
+                        "$type": "color",
+                        "$value": {
+                            "colorSpace": "srgb",
+                            "components": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "alpha": 0
+                        }
+                    },
+                    "text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionInactive}"
+                    }
+                }
+            }
+        }
+    },
+    "disabled": {
+        "borderWidth": {
+            "$type": "dimension",
+            "$value": {
+                "value": 1,
+                "unit": "px"
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "accordion": {
+                "headerFocusBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                },
+                "bottomLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

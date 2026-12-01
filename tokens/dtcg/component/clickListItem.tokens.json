@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "clickListItem": {
+                "borderColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "labelColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "backgroundHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                }
+            }
+        }
+    }
+}

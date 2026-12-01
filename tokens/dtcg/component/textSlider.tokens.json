@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "textSlider": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "textError": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                }
+            }
+        }
+    }
+}

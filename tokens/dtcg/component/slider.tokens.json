@@ -1,0 +1,52 @@
+{
+    "color": {
+        "component": {
+            "slider": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "textFocus": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "textDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "helperText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "trackBaseColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "trackMarkerColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "filledTrackColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "filledTrackColorDisabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "thumbFillColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral0}"
+                },
+                "thumbBorderColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "disabledThumbColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                }
+            }
+        }
+    }
+}

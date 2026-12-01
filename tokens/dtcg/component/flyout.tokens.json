@@ -1,0 +1,20 @@
+{
+    "color": {
+        "component": {
+            "flyout": {
+                "outline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "scrollerThumb": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "scrollerThumbBorder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

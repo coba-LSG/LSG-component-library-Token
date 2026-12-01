@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "thumbnailLink": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                }
+            }
+        }
+    }
+}

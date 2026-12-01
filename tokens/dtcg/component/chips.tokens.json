@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "chips": {
+                "label": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "condensedRadioGroupBorder": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "feedback": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

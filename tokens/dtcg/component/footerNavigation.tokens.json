@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "footerNavigation": {
+                "border": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                },
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "link": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "linkHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondaryHover}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "color": {
+        "component": {
+            "badge": {
+                "dot": {
+                    "color": {
+                        "$description": "Unfinished TypeScript declaration (component/badge.tokens.ts, default[\"color\"][\"component\"][\"badge\"][\"dot\"][\"color\"]): \"inherit\". Not a DTCG token."
+                    },
+                    "background": {
+                        "$type": "color",
+                        "$value": "{color.semantic.actionPrimary}"
+                    }
+                },
+                "highlight": {},
+                "primary": {
+                    "background": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "color": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1Inscription}"
+                    }
+                }
+            }
+        }
+    },
+    "typography": {
+        "component": {
+            "badge": {
+                "default": {
+                    "$type": "typography",
+                    "$value": "{typography.semantic.textBadge}"
+                },
+                "large": {
+                    "$type": "typography",
+                    "$value": "{typography.semantic.textBadgeLarge}"
+                }
+            }
+        }
+    }
+}

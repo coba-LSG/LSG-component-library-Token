@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "brandbar": {
+                "claimText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "border": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

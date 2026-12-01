@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "upload": {
+                "backgroundContainer": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "backgroundHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                },
+                "borderHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "disabled": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral3}"
+                }
+            }
+        }
+    }
+}

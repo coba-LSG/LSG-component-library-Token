@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "textHighlight": {
+                "colBrandPrimary1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

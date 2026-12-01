@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "cardContainer": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "background": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "outline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.cardOutline}"
+                },
+                "separatorLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

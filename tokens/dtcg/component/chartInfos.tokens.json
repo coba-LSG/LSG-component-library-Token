@@ -1,0 +1,120 @@
+{
+    "color": {
+        "component": {
+            "chartInfos": {
+                "palette1": {
+                    "colBackground": {
+                        "$type": "color",
+                        "$value": "{color.semantic.background}"
+                    },
+                    "colNeutral2": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral2}"
+                    },
+                    "colNeutral7": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral7}"
+                    },
+                    "colBrandPrimary1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "colNeutral0": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral0}"
+                    },
+                    "colNeutral1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral1}"
+                    },
+                    "colNeutral3": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral3}"
+                    },
+                    "colNeutral4": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral4}"
+                    },
+                    "colNeutral5": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral5}"
+                    },
+                    "colNeutral6": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral6}"
+                    },
+                    "colNeutral8": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral8}"
+                    },
+                    "secondaryAccent1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent1}"
+                    },
+                    "secondaryAccent2": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent2}"
+                    },
+                    "secondaryAccent3": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent3}"
+                    },
+                    "secondaryAccent4": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent4}"
+                    },
+                    "secondaryAccent5": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent5}"
+                    },
+                    "secondaryAccent6": {
+                        "$type": "color",
+                        "$value": "{color.semantic.secondaryAccent6}"
+                    },
+                    "colTextSupplementary": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textSupplementary}"
+                    },
+                    "colTextPrimary": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    }
+                },
+                "ChartInfoColors": {
+                    "brand_Primary_1": {
+                        "$type": "color",
+                        "$value": "{color.semantic.brandPrimary1}"
+                    },
+                    "brand_Primary_2": {
+                        "$type": "color",
+                        "$value": "{color.semantic.neutral7}"
+                    },
+                    "label_text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "value_text": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    },
+                    "text_red": {
+                        "$type": "color",
+                        "$value": "{color.semantic.error}"
+                    },
+                    "text_green": {
+                        "$type": "color",
+                        "$value": "{color.semantic.success}"
+                    },
+                    "text_warning": {
+                        "$type": "color",
+                        "$value": "{color.semantic.warning}"
+                    },
+                    "text_neutral": {
+                        "$type": "color",
+                        "$value": "{color.semantic.textPrimary}"
+                    }
+                }
+            }
+        }
+    }
+}

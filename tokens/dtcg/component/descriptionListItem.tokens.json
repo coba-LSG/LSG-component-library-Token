@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "descriptionListItem": {
+                "termText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textHighlight}"
+                },
+                "descriptionText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

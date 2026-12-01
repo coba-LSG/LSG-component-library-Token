@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "formLink": {
+                "label": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "link": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "underlineColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "underlineColorHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiaryHover}"
+                }
+            }
+        }
+    }
+}

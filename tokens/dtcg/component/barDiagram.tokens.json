@@ -1,0 +1,80 @@
+{
+    "color": {
+        "component": {
+            "barDiagram": {
+                "label": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "subline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "barTrackDefault": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "barTrackDark": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "barTrackSecondary1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent1}"
+                },
+                "barTrackSecondary2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent2}"
+                },
+                "barTrackSecondary3": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent3}"
+                },
+                "barTrackSecondary4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent4}"
+                },
+                "barTrackSecondary5": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent5}"
+                },
+                "barTrackSecondary6": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent6}"
+                },
+                "barTrackSuccess": {
+                    "$type": "color",
+                    "$value": "{color.semantic.success}"
+                },
+                "barTrackWarning": {
+                    "$type": "color",
+                    "$value": "{color.semantic.warning}"
+                },
+                "barTrackError": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "bar": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "barBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                },
+                "barLimiter": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "labelSuccess": {
+                    "$type": "color",
+                    "$value": "{color.semantic.success}"
+                },
+                "labelError": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                }
+            }
+        }
+    }
+}

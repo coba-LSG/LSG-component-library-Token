@@ -1,0 +1,28 @@
+{
+    "color": {
+        "component": {
+            "pagination": {
+                "colTextSupplementary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "colActionTertiary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionTertiary}"
+                },
+                "colActionSecondary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colActionPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                }
+            }
+        }
+    }
+}

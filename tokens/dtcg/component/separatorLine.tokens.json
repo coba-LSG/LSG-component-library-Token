@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "separatorLine": {
+                "separatorLine": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

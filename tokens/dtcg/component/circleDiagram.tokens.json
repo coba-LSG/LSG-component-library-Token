@@ -1,0 +1,40 @@
+{
+    "color": {
+        "component": {
+            "circleDiagram": {
+                "value": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "label": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textSupplementary}"
+                },
+                "chartTrackDefault": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "chartTrackDark": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "pieDefault": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "pieDark": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "chartTrackBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                },
+                "barLimiter": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                }
+            }
+        }
+    }
+}

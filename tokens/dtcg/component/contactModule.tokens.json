@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "contactModule": {
+                "text": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

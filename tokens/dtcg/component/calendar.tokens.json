@@ -1,0 +1,32 @@
+{
+    "color": {
+        "component": {
+            "calendar": {
+                "colActionSecondary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionSecondary}"
+                },
+                "colActionInactive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionInactive}"
+                },
+                "colBackgroundHover": {
+                    "$type": "color",
+                    "$value": "{color.semantic.backgroundHover}"
+                },
+                "colNeutral2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                },
+                "colActionPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.actionPrimary}"
+                },
+                "colBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                }
+            }
+        }
+    }
+}

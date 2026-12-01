@@ -1,0 +1,16 @@
+{
+    "color": {
+        "component": {
+            "breadCrumbs": {
+                "claimText": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "separator": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

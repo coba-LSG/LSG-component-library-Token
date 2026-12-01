@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "simpleFooter": {
+                "claim": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "color": {
+        "component": {
+            "simpleTable": {
+                "borderColor": {
+                    "$type": "color",
+                    "$value": "{color.semantic.fineLine}"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "color": {
+        "component": {
+            "infoAreaItem": {
+                "overline": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "value": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "negative": {
+                    "$type": "color",
+                    "$value": "{color.semantic.error}"
+                },
+                "positive": {
+                    "$type": "color",
+                    "$value": "{color.semantic.success}"
+                }
+            }
+        }
+    }
+}

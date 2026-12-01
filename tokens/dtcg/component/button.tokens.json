@@ -1,0 +1,35 @@
+{
+    "marginBottom": {
+        "$description": "Unfinished TypeScript declaration (component/button.tokens.ts, default[\"marginBottom\"]): \"{size.semantic.marginBottomSmall}\". Not a DTCG token."
+    },
+    "paddingTopBottom": {
+        "$description": "Unfinished TypeScript declaration (component/button.tokens.ts, default[\"paddingTopBottom\"]): \"{size.semantic.marginMedium}\". Not a DTCG token."
+    },
+    "paddingLeftRight": {
+        "$description": "Unfinished TypeScript declaration (component/button.tokens.ts, default[\"paddingLeftRight\"]): \"{size.semantic.marginMedium}\". Not a DTCG token."
+    },
+    "paddingLeftRightIconReduced": {
+        "$description": "Unfinished TypeScript declaration (component/button.tokens.ts, default[\"paddingLeftRightIconReduced\"]): \"\". Not a DTCG token."
+    },
+    "minWidth": {
+        "$description": "Unfinished TypeScript declaration (component/button.tokens.ts, default[\"minWidth\"]): \"{size.semantic.widthMedium}\". Not a DTCG token."
+    },
+    "typography": {
+        "component": {
+            "button": {
+                "$type": "typography",
+                "$value": "{typography.semantic.textInfoStrong}"
+            }
+        }
+    },
+    "size": {
+        "component": {
+            "button": {
+                "maxWidth": {
+                    "$type": "dimension",
+                    "$value": "{size.semantic.textWidth.narrow.textInfoStrong}"
+                }
+            }
+        }
+    }
+}

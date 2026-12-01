@@ -1,0 +1,372 @@
+{
+    "color": {
+        "semantic": {
+            "brandPrimary1": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/cobaYellow/90/$value"
+                }
+            },
+            "brandPrimary1Hover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/cobaYellow/100/$value"
+                }
+            },
+            "brandPrimary1Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolLight/80/$value"
+                }
+            },
+            "brandPrimary1HoverInscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolLight/90/$value"
+                }
+            },
+            "secondaryAccent1": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary1/100/$value"
+                }
+            },
+            "secondaryAccent2": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary2/100/$value"
+                }
+            },
+            "secondaryAccent3": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary3/100/$value"
+                }
+            },
+            "secondaryAccent4": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary4/100/$value"
+                }
+            },
+            "secondaryAccent5": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary5/100/$value"
+                }
+            },
+            "secondaryAccent6": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/secondary6/100/$value"
+                }
+            },
+            "secondaryAccent1Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/white/100/$value"
+                }
+            },
+            "secondaryAccent2Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrol/92/$value"
+                }
+            },
+            "secondaryAccent3Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrol/92/$value"
+                }
+            },
+            "secondaryAccent4Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrol/92/$value"
+                }
+            },
+            "secondaryAccent5Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrol/92/$value"
+                }
+            },
+            "secondaryAccent6Inscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/white/100/$value"
+                }
+            },
+            "white": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/white/100/$value"
+                }
+            },
+            "aiMarkerBadgePicture": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolLight/10/$value"
+                }
+            },
+            "aiMarkerBadgeLight": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolLight/30/$value"
+                }
+            },
+            "aiMarkerBadgeOcean": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolDark/40/$value"
+                }
+            },
+            "aiMarkerBadgeSand": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/30/$value"
+                }
+            },
+            "footerBackground": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrolDark/10/$value"
+                }
+            },
+            "neutral0": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/10/$value"
+                }
+            },
+            "neutral1": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/20/$value"
+                }
+            },
+            "neutral2": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/30/$value"
+                }
+            },
+            "neutral3": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/40/$value"
+                }
+            },
+            "neutral4": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/50/$value"
+                }
+            },
+            "neutral5": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/60/$value"
+                }
+            },
+            "neutral6": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/70/$value"
+                }
+            },
+            "neutral7": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/80/$value"
+                }
+            },
+            "neutral8": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/90/$value"
+                }
+            },
+            "background": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/10/$value"
+                }
+            },
+            "contentPrimary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/80/$value"
+                }
+            },
+            "backgroundHover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/20/$value"
+                }
+            },
+            "separatorLine": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/50/$value"
+                }
+            },
+            "fineLine": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/30/$value"
+                }
+            },
+            "textPrimary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/80/$value"
+                }
+            },
+            "textSupplementary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/60/$value"
+                }
+            },
+            "textHighlight": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/90/$value"
+                }
+            },
+            "cardOutline": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/30/$value"
+                }
+            },
+            "actionPrimary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/80/$value"
+                }
+            },
+            "actionPrimaryHover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/90/$value"
+                }
+            },
+            "actionSecondary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/80/$value"
+                }
+            },
+            "actionSecondaryHover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/90/$value"
+                }
+            },
+            "actionTertiary": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/60/$value"
+                }
+            },
+            "actionTertiaryHover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/70/$value"
+                }
+            },
+            "actionInactive": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/40/$value"
+                }
+            },
+            "actionOutlineInactive": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/40/$value"
+                }
+            },
+            "actionKeyboardFocus": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/sand/70/$value"
+                }
+            },
+            "success": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/green/90/$value"
+                }
+            },
+            "successInscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/white/100/$value"
+                }
+            },
+            "warning": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/yellow/90/$value"
+                }
+            },
+            "warningInscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/petrol/88/$value"
+                }
+            },
+            "error": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/red/90/$value"
+                }
+            },
+            "errorInscription": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/white/100/$value"
+                }
+            },
+            "shadow01": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/36/$value"
+                }
+            },
+            "shadow02": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/28/$value"
+                }
+            },
+            "shadow03": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/24/$value"
+                }
+            },
+            "shadowCard": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/24/$value"
+                }
+            },
+            "shadowCardHover": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/20/$value"
+                }
+            },
+            "shadowCardActive": {
+                "$type": "color",
+                "$value": {
+                    "$ref": "../primitive/color.tokens.json#/color/primitive/shadow/16/$value"
+                }
+            }
+        }
+    }
+}

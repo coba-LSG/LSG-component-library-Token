@@ -1,0 +1,72 @@
+{
+    "color": {
+        "component": {
+            "pieChart": {
+                "colBackground": {
+                    "$type": "color",
+                    "$value": "{color.semantic.background}"
+                },
+                "colTextPrimary": {
+                    "$type": "color",
+                    "$value": "{color.semantic.textPrimary}"
+                },
+                "colBrandPrimary1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.brandPrimary1}"
+                },
+                "colNeutral1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral1}"
+                },
+                "colNeutral2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral2}"
+                },
+                "colNeutral3": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral3}"
+                },
+                "colNeutral4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral4}"
+                },
+                "colNeutral5": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral5}"
+                },
+                "colNeutral6": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral6}"
+                },
+                "colNeutral7": {
+                    "$type": "color",
+                    "$value": "{color.semantic.neutral7}"
+                },
+                "secondaryAccent1": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent1}"
+                },
+                "secondaryAccent2": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent2}"
+                },
+                "secondaryAccent3": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent3}"
+                },
+                "secondaryAccent4": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent4}"
+                },
+                "secondaryAccent5": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent5}"
+                },
+                "secondaryAccent6": {
+                    "$type": "color",
+                    "$value": "{color.semantic.secondaryAccent6}"
+                }
+            }
+        }
+    }
+}
